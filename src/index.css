@@ -1,0 +1,262 @@
+*
+{
+  padding:0px;
+  margin:0px;
+  box-sizing: border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body
+{
+  background-color: #0f172a;
+}
+/* Navbar */
+.navbar
+{
+  background-color: #151d30;
+  padding:30px;
+  display: flex;
+  justify-content: space-between;
+  border-bottom-left-radius: 50px;
+  border-bottom-right-radius: 50px;
+  box-shadow: 0 2px 10px rgb(10, 10, 10);
+  border-bottom: rgb(255, 255, 255,0.14) solid;
+}
+
+.navbar-img
+{
+  border-radius: 100px;
+  width:70px;
+}
+
+.navbar-img:hover
+{
+  box-shadow: 0 4px 15px rgb(137, 129, 193);
+}
+
+.navbar-links-not
+{
+  padding: 15px;
+  background-color: #151d30;
+  border: rgb(255, 255, 255,0.14) solid;
+  color: white;
+  margin: 20px;
+  border-radius: 40px;
+  text-decoration: none;
+  font-weight:bolder;
+}
+
+.navbar-links-not:hover
+{
+    box-shadow: 0 4px 15px rgb(47, 47, 48);
+}
+
+.navbar-links
+{
+  padding: 15px;
+  background-color: #3b82f6;
+  box-shadow: 0 2px 50px #1b468a;
+  color: white;
+  margin: 20px;
+  border-radius: 40px;
+  text-decoration: none;
+  font-weight:bolder;
+}
+
+/* Not Found  */
+.not-found
+{
+  align-items: center;
+  text-align: center;
+  padding: 100px;
+  margin: auto;
+  margin-top: 50px;
+  color: white;
+}
+
+.not-found-logo
+{
+  color: rgb(255, 187, 0);
+  font-size: 80px;
+  margin-bottom: 20px;
+}
+
+.not-found-heading
+{
+  font-size: 60px;
+}
+
+.not-found-home
+{
+  margin-top: 30px;
+ background-color: #3b82f6;
+ padding: 20px;
+ font-size: 20px;
+ text-decoration: none;
+ color: white;
+ font-weight: bold;
+ border-radius: 50px;
+ 
+}
+
+
+/* Home Page */
+.homepage
+{
+  text-align: center;
+  margin: auto;
+  font-size: 20px;
+}
+
+.search-bar,.search-text
+{
+  font-size: 20px;
+  margin-left: 10px;
+  margin-top: 30px;
+  text-align: center;
+}
+
+.search-button
+{
+  background-color: #0f172a;
+  border: none;
+}
+
+.search-button:hover
+{
+  cursor: pointer;
+}
+
+.search-text
+{
+   background: color-mix(in srgb, #ffffff 8%, transparent);
+  padding: 10px;
+  border-radius: 20px;
+  border: rgb(146, 145, 145,0.14) solid;
+  color:rgb(146, 145, 145);
+  display: inline-block; 
+}
+
+.search-text:hover
+{
+  border: rgb(58, 130, 245,0.14) solid;
+  box-shadow: 0 2px 20px #0e264b;
+  transform: translateY(-2px); 
+  transition: transform 0.2s ease;
+}
+
+.search-bar
+{
+  color:#3b82f6;
+}
+
+/* Display basic info */
+.display
+{
+   background: color-mix(in srgb, #ffffff 8%, transparent);
+  padding: 40px;
+  max-width:500px;
+  margin:auto;
+  margin-top: 40px;
+  border-radius: 20px;
+  box-shadow: 0 2px 10px rgb(12, 12, 12);
+  color: color-mix(in srgb, #ffffff 50%, transparent);
+   border: rgba(255, 255, 255, 0.14) solid;
+}
+
+.location-pin
+{
+  color: rgb(163, 33, 33);
+  padding-right: 5px;
+}
+
+.date-time
+{
+  margin-top: 15px;
+}
+
+.temperature
+{
+  margin-top: 10px;
+}
+.description
+{
+  font-size: 40px;
+  color: white;
+  font-weight: bold;
+}
+
+.weather-type
+{
+  width: 150px;
+}
+.clock
+{
+  color:#3b82f6;
+}
+/* Display extra info */
+.extra
+{
+  background: color-mix(in srgb, #ffffff 8%, transparent);
+  padding: 20px;
+  max-width:500px;
+  margin:auto;
+  margin-top: 40px;
+  border-radius: 20px;
+  box-shadow: 0 2px 10px rgb(12, 12, 12);
+  color: color-mix(in srgb, #ffffff 50%, transparent);
+  border: rgba(255, 255, 255, 0.14) solid;
+  display: flex;
+  flex-direction: column;
+}
+
+.extra-1,.extra-2
+{
+  display: flex;
+  flex-direction: row;
+}
+
+.extra-1 p,.extra-2 p
+{
+  background: color-mix(in srgb, #ffffff 10%, transparent);
+  border: rgba(255, 255, 255, 0.14) solid;
+  padding: 10px;
+  border-radius: 10px;
+  margin: 10px;
+  font-size: large;
+  color: white;
+  font-weight: bold;
+  width: 300px;
+}
+
+.extra-1 p:hover,.extra-2 p:hover
+{
+  transform: translateY(-2px);
+  transition: transform 0.2s ease;
+}
+
+.view-details
+{
+  background-color: #3b82f6;
+  padding: 20px;
+  border-radius: 50px;
+  max-width: 500px;
+  margin: auto;
+  margin: 40px auto;
+  color: white;
+  font-weight:bold;
+  border: rgb(255, 255, 255,0.14) solid;
+}
+
+.view-details:hover
+{
+    box-shadow: 0 2px 50px #1b468a;
+    transform: translateY(-2px);
+    transition: transform 0.2s ease;
+}
+.view-details-link
+{
+  text-decoration: none;
+  color: white;
+}
+
